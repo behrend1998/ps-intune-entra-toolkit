@@ -1,0 +1,9 @@
+{
+  "TenantDomain": "contoso.onmicrosoft.com",
+  "StaleDeviceDays": 30,
+  "DefaultUsageLocation": "DE",
+  "DefaultSecurityGroups": [
+    "SG-M365-StandardUsers",
+    "SG-Intune-Win11-Devices"
+  ]
+}

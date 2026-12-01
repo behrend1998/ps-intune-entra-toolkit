@@ -1,0 +1,10 @@
+# Generierte Reports & lokale Tenant-Konfigurationen
+reports/
+*.csv
+*.html
+config/tenant.local.json
+
+# OS & Editor
+Thumbs.db
+.vscode/
+*.log
