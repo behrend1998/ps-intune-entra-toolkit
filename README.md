@@ -89,5 +89,4 @@ Dieses Repository enthält **keinerlei echte Tenant-IDs, Zugangsdaten oder produ
 
 ## Autor
 
-**Jan Behrend** – Angehender Fachinformatiker für Systemintegration (FISI)  
-Fokus: Microsoft Intune, Entra ID, Defender for Endpoint (MD-102) & PowerShell-Automatisierung.
+**Jan Behrend** – [github.com/behrend1998](https://github.com/behrend1998)
